@@ -38,3 +38,7 @@ https://editor.p5js.org/yitaozhang/sketches/Cb9M6sCaS
 
 week10
 https://editor.p5js.org/yitaozhang/sketches/1fi5c3xFn
+
+reflective statement：Before this module, I had no prior coding experience. I have learned a lot about creative coding, including flocking simulation, Conway’s Game of Life, Rita.js and p5.gui. It was really rewarding to see how simple rules in code can create interesting visual outputs. This course has been very beneficial for me.
+
+statement on AI：I used AI. When I was unsure how to write certain parts of the code, I asked AI to guide and teach me. My creative ideas and design decisions remain my own.
